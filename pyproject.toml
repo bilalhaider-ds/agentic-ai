@@ -4,12 +4,16 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 authors = [
-    { name = "Bilal Haider", email = "your_email@example.com" }
+    { name = "Bilal Haider", email = "bilalhaider4911@gmail.com" }
 ]
 requires-python = ">=3.10"
 dependencies = [
+    "black>=26.10.1",
+    "isort>=9.0.2",
     "langchain>=1.4.10",
+    "langchain-nvidia-ai-endpoints>=1.5.0",
     "langgraph>=1.2.24",
+    "python-dotenv>=1.2.4",
 ]
 
 [project.scripts]
