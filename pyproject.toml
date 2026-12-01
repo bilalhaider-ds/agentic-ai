@@ -12,6 +12,7 @@ dependencies = [
     "isort>=9.0.2",
     "langchain>=1.4.10",
     "langchain-nvidia-ai-endpoints>=1.5.0",
+    "langchain-openai>=1.7.4",
     "langgraph>=1.2.24",
     "python-dotenv>=1.2.4",
 ]
